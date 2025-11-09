@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    @import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Taviraj:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+    font-family: 'Nunito';
+}
+
+body {
+    background: #F7F6F4;
+}
+
+.container {
+    max-width: 1410px;
+    margin: 0 auto;
+    padding: 50px 120px;
+
+}
+
+.head {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 50px;
+    position: relative;
+
+    img {
+        position: absolute;
+        left: 0;
+    }   
+
+    nav {
+        ul {
+            display: flex;
+            list-style: none;
+            gap: 50px;
+
+            li {
+                a {
+                    text-decoration: none;
+                    color: black;
+                    font-weight: 500;
+                    letter-spacing: 0.4px;
+
+                    &:hover {
+                        color: #555;
+                    }
+                }
+            }
+        }
+    }
+}
+
+#way-cambas {
+    display: flex;
+    background-color: #F1DDC9;
+    margin-bottom: 90px;
+    padding: 35px 0;
+
+}
+
+.contentse {
+
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    padding: 40px;
+
+    h1 {
+        width: 560px;
+        font-size: 65px;
+        color: #806A5F;
+    }
+
+    p {
+        width: 580px;
+        font-size: 21px;
+        color: #9E8872;
+    }
+
+    button {
+        width: 220px;
+        padding: 26px 56px;
+        background-color: #D74728;
+        border: none;
+        color: white;
+        font-size: 20px;
+        cursor: pointer;
+    }
+
+}
+
+#monthly-deals {
+    h2 {
+        margin-bottom: 100px;
+        font-size: 50px;
+        color: #574C41;
+    }
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 130px;
+
+}
+
+.watches {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    width: 300px;
+    padding: 180px 30px 0 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: all 0.3ms;
+
+    &:hover {
+        transform: scale(1.08);
+    }
+
+    p {
+        padding: 20px 0;
+        text-align: start;
+        color: #806A5F;
+        font-size: 20px;
+    }
+
+    .img {
+        position: absolute;
+        top: -50px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+}
+
+#recent-news {
+    h2 {
+        margin-bottom: 100px;
+        font-size: 50px;
+        color: #574C41;
+    }
+}
+
+.recent-news {
+    display: flex;
+    gap: 130px;
+}
+
+.recent-news-text {
+    margin: auto 0;
+
+    p {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+}

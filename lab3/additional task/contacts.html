@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="css/style.css">
+  <title>To-Do List</title>
+</head>
+
+<body>
+  <div class="wrapper">
+    <header class="header">
+      <div class="container">
+        <h1 class="title title--header">To-Do List</h1>
+        <div class="panel panel--input">
+          <input type="text" class="panel__input" placeholder="Введіть завдання…">
+          <button class="panel__button">
+            <img src="images/sprite/send.svg" alt="Додати завдання">
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <div class="container">
+        <div class="panel panel--hight">
+          <h2 class="title title--main">Мій список справ</h2>
+          <hr>
+          <div class="sort">
+            <div class="sort__header">  
+              <button class="button button--panel">Сортувати</button>
+            </div>
+
+            <div class="sort__dropdown sort__dropdown--noactive">
+              <img src="images/sprite/Shape.svg" alt="" class="sort__icon">
+              <ul class="sort__menu">
+                <li><a href="#" class="sort__item button--panel sort__item--all" data-sort="all">Усі</a></li>
+                <li><a href="#" class="sort__item button--panel sort__item--active" data-sort="active">Активні</a></li>
+                <li><a href="#" class="sort__item button--panel sort__item--done" data-sort="done">Виконані</a></li>
+                <li><a href="#" class="sort__item button--panel sort__item--high" data-sort="high">Високий пріоритет</a>
+                </li>
+                <li><a href="#" class="sort__item button--panel sort__item--low" data-sort="low">Низький пріоритет</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="task task--empty">
+            <ul>
+              <li class="task button--panel task__priority--high">
+                <span class="task__priority"></span>
+                <img src="images/sprite/check.svg" alt="" width=20px height="20px"><span
+                  class="task__text task__text--completed">Зробити макет
+                  To-Do List</span> <img src="images/sprite/magicpen.svg" alt=""> <img src="images/sprite/Trash 2.svg"
+                  alt="">
+              <li class="task__empty">Задач нет</li>
+
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <div class="panel">
+          <div class="panel__inner">
+            <div class="panel__item">
+              <p class="panel__text">Усього завдань:</p>
+              <span class="panel__text panel__text--changing">5</span>
+            </div>
+            <div class="panel__item">
+              <p class="panel__text">Виконано:</p>
+              <span class="panel__text panel__text--changing">0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+
+</html>

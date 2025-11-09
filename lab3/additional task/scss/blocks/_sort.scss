@@ -1,0 +1,44 @@
+.sort {
+  display: flex;
+  gap: 10px;
+  align-items: center; 
+
+  &__header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  &__dropdown {
+    display: flex;
+    flex-direction: row;  
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;    
+
+    &--noactive {
+    }
+
+    &--active {
+      display: flex;       
+    }
+
+    & .sort__icon {
+      flex-shrink: 0;      
+      width: 20px;
+      height: 20px;
+    }
+
+    & .sort__menu {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+
+      & .sort__item {
+        text-decoration: none;
+        display: inline-block;
+        text-align: center;
+      }
+    }
+  }
+}
