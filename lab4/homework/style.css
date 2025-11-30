@@ -1,0 +1,134 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.page-container {
+    display: grid;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    grid-template-areas:
+        "header header header"
+        "nav article ads"
+        "footer footer footer";
+    grid-template-columns: 200px 1fr 150px;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+}
+
+.page-header {
+    grid-area: header;
+    background-color: #007bff;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.page-footer {
+    grid-area: footer;
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+.main-article {
+    grid-area: article;
+    padding: 20px;
+}
+
+.main-nav {
+    grid-area: nav;
+    background-color: #e9ecef;
+    padding: 15px;
+}
+
+.site-ads {
+    grid-area: ads;
+    background-color: #ffe4e1;
+    padding: 15px;
+    text-align: center;
+}
+
+.main-nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+.main-nav a {
+    display: block;
+    padding: 5px 0;
+    text-decoration: none;
+    color: #333;
+}
+
+.main-nav a:hover {
+    color: #007bff;
+}
+
+@media (max-width: 480px) {
+    .page-container {
+        grid-template-areas:
+            "header"
+            "nav"
+            "article"
+            "ads"
+            "footer";
+        grid-template-columns: 1fr;
+    }
+}
+
+.gallery-title {
+    text-align: center;
+    color: white;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+
+.gallery {
+    display: grid;
+    padding: 0;
+    gap: 15px;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.gallery-item {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    overflow: hidden;
+    background-color: #e9ecef;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+.gallery-item figcaption {
+    padding: 5px 0;
+    font-size: 0.9em;
+    color: #555;
+}
+
+
+.gallery-item figcaption {
+    padding: 5px 0;
+    font-size: 0.9em;
+    color: #555;
+}
